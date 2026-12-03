@@ -46,4 +46,4 @@ __all__ = [
     "wolfx_intensity_to_scale",
 ]
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
