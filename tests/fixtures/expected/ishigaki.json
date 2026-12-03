@@ -1,0 +1,23 @@
+{
+  "kind": "eew",
+  "key": "eew-id:20261122174303",
+  "baseKey": "eew-id:20261122174303",
+  "time": "2026/11/22 17:43:49",
+  "announcedTime": "2026/11/22 17:43:49",
+  "originTime": "2026/11/22 17:42:53",
+  "cancel": false,
+  "isWarn": false,
+  "isFinal": true,
+  "serial": 4,
+  "eventId": "20261122174303",
+  "isAssumption": false,
+  "hypocenter": "石垣島近海",
+  "estScale": 10,
+  "estMagnitude": 3.7,
+  "prefs": [],
+  "lat": 24.6,
+  "lon": 124.6,
+  "depthKm": 60,
+  "areaArrivals": [],
+  "areaScales": []
+}

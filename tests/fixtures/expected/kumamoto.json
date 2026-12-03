@@ -1,0 +1,37 @@
+{
+  "kind": "eew",
+  "key": "eew-id:20261119022225",
+  "baseKey": "eew-id:20261119022225",
+  "time": "2026/11/19 02:23:00",
+  "announcedTime": "2026/11/19 02:23:00",
+  "originTime": "2026/11/19 02:22:25",
+  "cancel": false,
+  "isWarn": false,
+  "isFinal": false,
+  "serial": 3,
+  "eventId": "20261119022225",
+  "isAssumption": false,
+  "hypocenter": "熊本県天草・芦北地方",
+  "estScale": 45,
+  "estMagnitude": 4.6,
+  "prefs": [
+    "熊本県"
+  ],
+  "lat": 32.3,
+  "lon": 130.5,
+  "depthKm": 10,
+  "areaArrivals": [
+    {
+      "pref": "熊本県",
+      "arrivalTime": "2026/11/19 02:22:36"
+    }
+  ],
+  "areaScales": [
+    {
+      "pref": "熊本県",
+      "name": "熊本県天草・芦北",
+      "scale": 45,
+      "scaleTo": null
+    }
+  ]
+}

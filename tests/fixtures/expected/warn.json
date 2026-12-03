@@ -1,0 +1,37 @@
+{
+  "kind": "eew",
+  "key": "eew-id:20261122174303",
+  "baseKey": "eew-id:20261122174303",
+  "time": "2026/11/22 17:43:49",
+  "announcedTime": "2026/11/22 17:43:49",
+  "originTime": "2026/11/22 17:42:53",
+  "cancel": false,
+  "isWarn": true,
+  "isFinal": false,
+  "serial": 5,
+  "eventId": "20261122174303",
+  "isAssumption": false,
+  "hypocenter": "石垣島近海",
+  "estScale": 30,
+  "estMagnitude": 3.7,
+  "prefs": [
+    "沖縄県"
+  ],
+  "lat": 24.6,
+  "lon": 124.6,
+  "depthKm": 60,
+  "areaArrivals": [
+    {
+      "pref": "沖縄県",
+      "arrivalTime": "2026/11/22 17:44:10"
+    }
+  ],
+  "areaScales": [
+    {
+      "pref": "沖縄県",
+      "name": "沖縄県八重山地方",
+      "scale": 30,
+      "scaleTo": null
+    }
+  ]
+}
